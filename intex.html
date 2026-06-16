@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Profissional - Rafael Ribeiro Pelentir</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --accent: #7c3aed;
+            --success: #16a34a;
+            --dark: #0f172a;
+            --gray-text: #475569;
+            --light-bg: #f8fafc;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            color: var(--dark); 
+            line-height: 1.6; 
+            padding: 40px 20px; 
+        }
+        .cv-container { 
+            max-width: 900px; 
+            margin: 0 auto; 
+            background: #ffffff; 
+            padding: 50px; 
+            border-radius: 16px; 
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.05);
+            border-top: 8px solid var(--primary);
+        }
+        
+        /* Cabeçalho */
+        header { 
+            border-bottom: 2px solid var(--border); 
+            padding-bottom: 25px; 
+            margin-bottom: 30px; 
+        }
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        h1 { font-size: 2.5rem; color: var(--dark); font-weight: 800; letter-spacing: -0.05em; }
+        .subtitle { font-size: 1.2rem; color: var(--primary); font-weight: 600; margin-top: 4px; }
+        .contact-info { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: 12px; 
+            margin-top: 20px; 
+            font-size: 0.95rem; 
+            color: var(--gray-text);
+            background: var(--light-bg);
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+        
+        /* Estrutura de Seções */
+        section { margin-bottom: 35px; }
+        h2 { 
+            font-size: 1.4rem; 
+            color: var(--dark); 
+            padding-bottom: 8px; 
+            margin-bottom: 18px; 
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        h2::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: linear-gradient(to right, var(--border), transparent);
+        }
+        p, li { font-size: 1rem; color: var(--gray-text); }
+        ul { margin-left: 22px; }
+        li { margin-bottom: 6px; }
+        
+        /* Cards e Itens */
+        .card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border-color: #cbd5e1;
+        }
+        .item-header { display: flex; justify-content: space-between; font-weight: 700; color: var(--dark); font-size: 1.1rem; }
+        .item-sub { color: var(--primary); font-style: italic; font-size: 0.95rem; margin-top: 2px; margin-bottom: 8px; }
+        
+        /* Destaques e Badges */
+        .finance-badge { 
+            display: inline-flex; 
+            align-items: center;
+            background-color: #f0fdf4; 
+            color: var(--success); 
+            font-size: 0.9rem; 
+            font-weight: 700; 
+            padding: 4px 12px; 
+            border-radius: 6px; 
+            border: 1px solid #bbf7d0; 
+            margin-top: 10px; 
+            margin-right: 10px;
+        }
+        .badge-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .badge { background: #eff6ff; color: var(--primary-dark); padding: 5px 12px; border-radius: 6px; font-size: 0.85rem; font-weight: 600; border: 1px solid #bfdbfe; }
+        .badge.soft { background: #f0fdf4; color: #166534; border-color: #bbf7d0; }
+        .badge.future { background: #f3e8ff; color: var(--accent); border-color: #e9d5ff; }
+        
+        /* Links */
+        .project-link { color: var(--primary); text-decoration: none; font-weight: bold; border-bottom: 1px dashed var(--primary); }
+        .project-link:hover { color: var(--primary-dark); }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="header-main">
+            <div>
+                <h1>Rafael Ribeiro Pelentir</h1>
+                <div class="subtitle">Desenvolvedor React Native | Técnico em Desenvolvimento de Sistemas | Empreendedor Tech</div>
+            </div>
+        </div>
+        <div class="contact-info">
+            <div>📍 Francisco Beltrão - PR</div>
+            <div>🏠 Bairro Jardim Seminário | Rua Argemiro de Lano, Nº 61</div>
+            <div>💬 WhatsApp: (46) 99912-6179</div>
+            <div>📧 rafaelpelentir.dev@gmail.com</div>
+        </div>
+    </header>
+
+    <!-- OBJETIVO -->
+    <section>
+        <h2>🎯 Objetivo Profissional</h2>
+        <p>Busco uma oportunidade no mercado corporativo para expandir meu currículo e evoluir profissionalmente. Meu foco é o aprendizado prático e o aprimoramento contínuo, entregando o meu melhor em tecnologia, atendimento, manufatura e estratégias de negócios para agregar valor aos resultados da empresa.</p>
+    </section>
+
+    <!-- PROJETO DESTAQUE / EMPRESA -->
+    <section>
+        <h2>🚀 Empreendedorismo & Projetos Autorais</h2>
+        <div class="card" style="border-left: 4px solid var(--primary);">
+            <div class="item-header">
+                <span>Fundador & Desenvolvedor Full-Stack</span>
+                <span>RRP - Currículos IA</span>
+            </div>
+            <div class="item-sub">Plataforma Web/Mobile: <a href="https://github.io" target="_blank" class="project-link">rafaelpelentir-ui.github.io/empresa.rlp/</a></div>
+            <p style="margin-bottom: 8px;"><strong>Propósito do Negócio:</strong> Idealizei e desenvolvi de ponta a ponta uma solução digital focada em utilidade social e sustentabilidade. O sistema ajuda profissionais a criarem e enviarem currículos modernos de forma digital, eliminando custos com papel e simplificando a ponte com recrutadores via web e aplicações mobile.</p>
+            <p><strong>Resultados de Escala e Monetização:</strong> Estruturei a estratégia comercial do software atendendo de forma recurrentemente **mais de 43 clientes por mês**. O modelo de negócios gerou validação financeira imediata com um **lucro líquido de R$ 220,00 por semana**, totalizando uma soma consolidada de **R$ 880,00 mensais** de receita gerada via código autoral.</p>
+            <div>
+                <div class="finance-badge">📈 Volumetria: +43 Clientes Atendidos / Mês</div>
+                <div class="finance-badge">💸 Lucro Total Somado: R$ 220/Semana | R$ 880/Mês</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIÊNCIA PROFISSIONAL EXTRA -->
+    <section>
+        <h2>💼 Histórico Profissional (Darios Pets - Francisco Beltrão)</h2>
+        
+        <div class="card">
+            <div class="item-header">
+                <span>Atendente Comercial e de Negócios</span>
+                <span>1 ano e 6 meses</span>
+            </div>
+            <div class="item-sub">Darios Pets</div>
+            <p>Atuação de alta performance com foco no relacionamento direto com o cliente, fechamento de vendas de produtos/serviços e prospecção de negócios. Comunicação altamente desenvolvida voltada para resolução de demandas e negociação ativa.</p>
+        </div>
+
+        <div class="card">
+            <div class="item-header">
+                <span>Atendente Geral</span>
+                <span>1 ano e 2 meses</span>
+            </div>
+            <div class="item-sub">Darios Pets</div>
+            <p>Suporte ao cliente na linha de frente do segmento pet shop, gerenciamento e controle de recepção, organização operacional de balcão e assistência ao público.</p>
+        </div>
+
+        <div class="card">
+            <div class="item-header">
+                <span>Menor Aprendiz (Fabricante de Coleiras e Tecidos)</span>
+                <span>1 ano e 7 meses</span>
+            </div>
+            <div class="item-sub">Darios Pets</div>
+            <p>Atuação no setor de produção da marca, trabalhando diretamente com corte, costura e fabricação de tecidos e coleiras personalizadas para pets. Controle de qualidade, foco em prazos e organização de estoque interno.</p>
+        </div>
+    </section>
+
+    <!-- FORMAÇÃO ACADÊMICA -->
+    <section>
+        <h2>📚 Formação Acadêmica</h2>
+        <div class="card">
+            <div class="item-header">
+                <span>Ensino Médio (3º Ano)</span>
+                <span>Concluindo em 2026</span>
+            </div>
+            <div class="item-sub">Colégio Estadual Mário de Andrade</div>
+        </div>
+        <div class="card">
+            <div class="item-header">
+                <span>Curso Técnico em Desenvolvimento de Sistemas</span>
+                <span>Finalizando</span>
+            </div>
+            <p>Formação voltada para a construção de arquiteturas de software, lógica computacional, modelagem de dados e aplicações comerciais.</p>
+        </div>
+    </section>
+
+    <!-- VISÃO DE FUTURO -->
+    <section>
+        <h2>🔮 Visão de Futuro e Próximos Passos</h2>
+        <div class="card" style="border-left: 4px solid var(--accent);">
